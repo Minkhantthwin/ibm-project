@@ -1,16 +1,16 @@
 export default function LandingPage() {
   return (
     <div className="landing">
-      <section className="hero">
-        <div className="container hero-inner">
-          <div className="hero-copy">
+      <section className="hero" style={{backgroundImage:'url(https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1600&auto=format&fit=crop)', backgroundSize:'cover', backgroundPosition:'center'}}>
+        <div className="container hero-inner" style={{backdropFilter:'blur(2px)'}}>
+          <div className="hero-copy" style={{background:'rgba(255,255,255,.8)', padding:24, borderRadius:12}}>
             <h1>Paradise Nursery Shopping</h1>
             <p>
-              Bring nature home with curated indoor plants, succulents, and gardening essentials. 
-              Healthy plants, fast delivery, and easy care guides.
+              Paradise Nursery brings nature to your home with healthy houseplants and easy care guides.
+              Explore our curated selection and enjoy fast, careful delivery.
             </p>
             <div className="cta-group">
-              <a href="#products" className="btn btn-primary">Shop Plants</a>
+              <a href="/products" className="btn btn-primary">Get Started</a>
               <a href="#about" className="btn btn-secondary">Learn More</a>
             </div>
           </div>
@@ -38,7 +38,7 @@ export default function LandingPage() {
                 <div className="product-thumb" />
                 <h3>{p.name}</h3>
                 <p className="price">${p.price.toFixed(2)}</p>
-                <button className="btn btn-outline">Add to cart</button>
+                <a className="btn btn-outline" href="/products">View product</a>
               </div>
             ))}
           </div>
