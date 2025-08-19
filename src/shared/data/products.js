@@ -12,7 +12,7 @@ export const products = [
     name: 'Monstera Deliciosa',
     price: 39.99,
     category: 'air-purifying',
-    image: 'https://images.unsplash.com/photo-1614594850845-2b2c58eea8c5?q=80&w=600&auto=format&fit=crop',
+    image: 'https://https://unsplash.com/photos/a-plant-with-green-leaves-against-a-pink-wall-46Kdn0hWQPg',
   },
   {
     id: 'snake-plant',
